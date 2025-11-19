@@ -13,7 +13,7 @@ class AsyncPage extends ConsumerWidget {
     return Scaffold(
       appBar: AppBar(title: const Text('Async Providers')),
       body: Padding(
-        padding: const EdgeInsets.all(16),
+        padding: const EdgeInsets.all(50),
         child: Column(
           children: [
             const Text(

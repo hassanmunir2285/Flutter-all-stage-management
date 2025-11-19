@@ -15,15 +15,6 @@ class HomePage extends ConsumerWidget {
     final theme = ref.watch(themeProvider);
 
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Riverpod Demo App'),
-        actions: [
-          IconButton(
-            icon: Icon(theme.isDark ? Icons.dark_mode : Icons.light_mode),
-            onPressed: () => ref.read(themeProvider).toggleTheme(),
-          ),
-        ],
-      ),
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,

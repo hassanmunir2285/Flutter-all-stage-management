@@ -1,9 +1,15 @@
 import 'package:flutter/material.dart';
-import 'package:get/get.dart';
-import 'welcome.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:get/get_navigation/src/root/get_material_app.dart';
+import 'package:statemanagement_project_02/welcome.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(
+    ProviderScope(
+      // <-- Only ONE ProviderScope in whole app
+      child: const MyApp(),
+    ),
+  );
 }
 
 class MyApp extends StatelessWidget {
